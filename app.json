@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "guardian",
+    "slug": "guardian",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": ".../../src/assets/locked.png",
+    "scheme": "myapp",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": ".../../src/assets/locked.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": ".../../src/assets/locked.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.simply_mon.guardian2"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": ".../../src/assets/locked.png"
+    },
+    "plugins": ["expo-router", "expo-font"],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "aaf38ad4-a8c7-4db1-bf99-4bcf986092e1"
+      }
+    }
+  }
+}
